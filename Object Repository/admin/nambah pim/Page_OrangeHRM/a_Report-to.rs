@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Report-to</name>
+   <tag></tag>
+   <elementGuidId>abd2c124-4a81-4046-8331-6a18fa875768</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-wrapper ') and (position() = 8)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-item ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.orangehrm-tabs-wrapper:nth-child(8) .orangehrm-tabs-item</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>74f94f0a-3f28-4a45-bd6d-c2a24debd08f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>orangehrm-tabs-item</value>
+      <webElementGuid>60c8c998-939f-439e-aacc-468288c119c1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/web/index.php/pim/viewReportToDetails/empNumber/174</value>
+      <webElementGuid>64968865-9d83-4474-b34a-1ac3dbf8ec25</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Report-to</value>
+      <webElementGuid>b1794eff-413b-4c75-87e1-31e9e7200ca1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-5393f87de71f091ede2cf62ae6a1cb4d</value>
+      <webElementGuid>fe6ce473-8e0b-4993-9bb5-e56d0951e079</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-wrapper ') and (position() = 8)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-item ')]</value>
+      <webElementGuid>46e53918-afad-456a-8d76-bf37bbc7fe07</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-wrapper ') and (position() = 8)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-item ')]</value>
+      <webElementGuid>4ece04f7-cfa5-42ff-a883-5ed6cecee088</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/web/index.php/pim/viewReportToDetails/empNumber/174' and (text() = 'Report-to' or . = 'Report-to')]</value>
+      <webElementGuid>b36f137a-13f8-4ef1-a7fc-3d0a4615f586</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

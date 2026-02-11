@@ -47,13 +47,15 @@ WebUI.setText(findTestObject('Object Repository/admin/input_Type for hints'), 'a
 
 WebUI.click(findTestObject('admin/div_Timothy Lewis Amiano'))
 
-WebUI.click(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_1'))
+WebUI.click(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_1 password'))
 
-WebUI.setEncryptedText(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_1'), '8SQVv/p9jVTHLrggi8kCzw==')
+WebUI.setEncryptedText(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_1 password'), '8SQVv/p9jVTHLrggi8kCzw==')
 
-WebUI.click(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_2'))
+WebUI.click(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_2 confirm password'))
 
-WebUI.setEncryptedText(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_2'), '8SQVv/p9jVTHLrggi8kCzw==')
+WebUI.setEncryptedText(findTestObject('Object Repository/admin/input_oxd-input oxd-input-active_2 confirm password'), '8SQVv/p9jVTHLrggi8kCzw==')
 
 WebUI.click(findTestObject('Object Repository/admin/button_Save'))
+
+WebUI.verifyElementPresent(findTestObject(null), 0)
 

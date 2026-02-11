@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
    <description></description>
-   <name>input_oxd-input oxd-input-active_2</name>
+   <name>input_oxd-input oxd-input-active_2 confirm password</name>
    <tag></tag>
    <elementGuidId>0c54ce1c-a881-47d1-828f-fb239d9dc227</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.oxd-grid-item--gutters.oxd-grid-item[data-v-c93bdbf3=&quot;&quot;][data-v-a64d9b08=&quot;&quot;]:nth-child(2) [type=&quot;password&quot;]</value>
-      </entry>
-      <entry>
          <key>XPATH</key>
          <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item--gutters ') and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item ') and (@data-v-c93bdbf3 = '') and (@data-v-a64d9b08 = '') and (position() = 2)]//*[@type = 'password']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.oxd-grid-item--gutters.oxd-grid-item[data-v-c93bdbf3=&quot;&quot;][data-v-a64d9b08=&quot;&quot;]:nth-child(2) [type=&quot;password&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_oxd-date-input</name>
+   <tag></tag>
+   <elementGuidId>5f64b0d8-25fa-404d-a097-ca7165d323e0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item--gutters ') and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item ') and (@data-v-c93bdbf3 = '') and (@data-v-6653c066 = '') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-date-input ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.oxd-grid-item--gutters.oxd-grid-item[data-v-c93bdbf3=&quot;&quot;][data-v-6653c066=&quot;&quot;]:nth-child(1) .oxd-date-input</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>de2c83e4-e851-40c7-b38a-9c666af34747</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>oxd-date-input</value>
+      <webElementGuid>e7a18892-994b-4a5a-a089-2dc5e2bdd992</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-57a1497d0bcb21cf368902cd0ccc63b9</value>
+      <webElementGuid>f7d26be9-2759-42a6-93af-2f139eaa0d00</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item--gutters ') and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item ') and (@data-v-c93bdbf3 = '') and (@data-v-6653c066 = '') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-date-input ')]</value>
+      <webElementGuid>21baefab-e80c-4450-8071-872223a321a3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item--gutters ') and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item ') and (@data-v-c93bdbf3 = '') and (@data-v-6653c066 = '') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-date-input ')]</value>
+      <webElementGuid>c77c8600-409b-4be8-82cc-b7ac6d06d93b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
