@@ -49,20 +49,18 @@ WebUI.setEncryptedText(findTestObject('Object Repository/admin/nambah pim/Page_O
 WebUI.setEncryptedText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_2'), 
     '/5S6MFFLcE4mlsixtc6/Tg==')
 
+// 1. Menghasilkan angka acak (misal antara 0 sampai 9999)
+int randomNumber = Math.abs(new Random().nextInt(10000))
 
-	// 1. Menghasilkan angka acak (misal antara 0 sampai 9999)
-	int randomNumber = Math.abs(new Random().nextInt(10000))
-	
-	//set kosong form employee id
-	WebUI.sendKeys(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'),
-		Keys.chord(Keys.CONTROL, 'a'))
-	
-	WebUI.sendKeys(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'),
-		Keys.chord(Keys.BACK_SPACE))
-	
-	// 2. Masukkan ke dalam kolom input (Gunakan .toString() karena setText butuh Teks)
-	WebUI.setText(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'), randomNumber.toString())
+//set kosong form employee id
+WebUI.sendKeys(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'), Keys.chord(
+        Keys.CONTROL, 'a'))
 
+WebUI.sendKeys(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'), Keys.chord(
+        Keys.BACK_SPACE))
+
+// 2. Masukkan ke dalam kolom input (Gunakan .toString() karena setText butuh Teks)
+WebUI.setText(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'), randomNumber.toString())
 
 boolean result = WebUI.waitForElementPresent(findTestObject('admin/nambah pim/Page_OrangeHRM/span_Username already exists'), 
     10)
@@ -72,130 +70,91 @@ println(result)
 if (result == false) {
     WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save'))
 } else {
-	int randomNum12 = Math.abs(new Random().nextInt(1000))
-	String username123 = "Joliefeliciaa" + randomNum12
-	
-	WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active'),
-		Keys.chord(Keys.CONTROL, 'a'))
-	
-	WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active'),
-		Keys.chord(Keys.BACK_SPACE))
-	
-	WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active'), username123)
+    int randomNum12 = Math.abs(new Random().nextInt(1000))
+
+    String username123 = 'Joliefeliciaa' + randomNum12
+
+    WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active'), 
+        Keys.chord(Keys.CONTROL, 'a'))
+
+    WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active'), 
+        Keys.chord(Keys.BACK_SPACE))
+
+    WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active'), 
+        username123)
 
     WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save'))
 }
-
 
 WebUI.delay(30)
 
 WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_3'), '787876756756')
 
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_yyyy-dd-mm'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_12'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Indonesian'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_1'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Single'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_30'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/span_Female'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save_1'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_2'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_A'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save_2'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Contact Details'))
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_4'), 'Pramuka Raya')
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_5'), 'Jakarta')
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_6'), '13145')
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_3'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Indonesia'))
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_7'), 'jakarta Timur')
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_8'), '0856576879879')
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_9'), 'joliefeliciaa@example.com')
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Emergency Contacts'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Dependents'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Immigration'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Job'))
-//
-//WebUI.doubleClick(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_yyyy-dd-mm_2'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_yyyy-dd-mm_2'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_3'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_4'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Account Assistant'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_5'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/span_Craft Workers'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_6'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Account Assistant'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_7'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Account Assistant'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_8'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Full-Time Permanent'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Salary'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Add_1'))
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_10'), '6000000')
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_4'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Grade 1'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_9'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Monthly'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Select_10'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/div_Grade 1'))
-//
-//WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_6'), '50000')
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Report-to'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Qualifications'))
-//
-//WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_Memberships'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Indonesian'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/span_Female'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save_1'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select_1'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_A'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Add_1'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Browse'))
+
+WebUI.uploadFile(findTestObject('Object Repository/admin/nambah pim/input_oxd-file-input'), 'C:\\Users\\asus2\\Downloads\\foto diri\\CV-Bahasa-Indonesia-Jolie-Felicia..pdf')
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save_2'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save_3'))
+
+WebUI.delay(15)
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/a_Contact Details'))
+
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active'), 'pramuka')
+
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_2'), 'Jakarta')
+
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_1'), 'Jakarta Timur')
+
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_3'), '13145')
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Indonesia'))
+
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_4'), '021678687456465')
+
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_5'), '085443424435')
+
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_6'), 'joliefelicia@example.com')
+
+boolean result1 = WebUI.waitForElementPresent(findTestObject('Object Repository/admin/nambah pim/span_Already exists'), 
+    10)
+
+println(result1)
+
+if (result1 == false) {
+    WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save'))
+} else {
+    int randomNum123 = Math.abs(new Random().nextInt(1000))
+
+    String username123 = ('Joliefeliciaa' + randomNum123) + 'example.com'
+
+    WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_6'), Keys.chord(Keys.CONTROL, 
+            'a'))
+
+    WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_6'), Keys.chord(Keys.BACK_SPACE))
+
+    WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_6'), username123)
+
+    WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save'))
+}
+
+WebUI.click(findTestObject('admin/nambah pim/Page_OrangeHRM/a_Job'))
 
