@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_dd-yyyy-mm</name>
+   <tag></tag>
+   <elementGuidId>2e167214-6bdf-40f2-bcfb-d66dccb86371</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@placeholder = 'dd-yyyy-mm']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[placeholder=&quot;dd-yyyy-mm&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>e0554a80-45b0-46ad-871f-3c2e955491a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>oxd-input oxd-input--active</value>
+      <webElementGuid>b62d8bb9-1c98-4648-bbc4-5ef9d42d530c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>dd-yyyy-mm</value>
+      <webElementGuid>12cb4cca-600d-4926-afdb-b79f643151ca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0e861c3cc60f0c0281ed5776b13242ca</value>
+      <webElementGuid>a68ee6d9-7c8d-4f5c-bbaa-ba4814e7a836</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@placeholder = 'dd-yyyy-mm']</value>
+      <webElementGuid>62603a96-e1df-498e-a8c6-d2c92f81025e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@placeholder = 'dd-yyyy-mm']</value>
+      <webElementGuid>4275bc80-cc3a-49c8-930a-68aeaa0828fb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'dd-yyyy-mm']</value>
+      <webElementGuid>420d67af-9fae-47cd-8cfb-3f04380f36e7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
    <description></description>
-   <name>div_Select_1</name>
+   <name>div_Select_location</name>
    <tag></tag>
-   <elementGuidId>cf03ecde-64e7-48f8-aafc-1ed84a976705</elementGuidId>
+   <elementGuidId>159813e6-9fc7-4db1-9657-8793ba985ceb</elementGuidId>
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-card-container ')]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-form ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-select-text ')]</value>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item--gutters ') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-select-text ')]</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value>.orangehrm-card-container > .oxd-form .oxd-select-text</value>
+         <value>.oxd-grid-item--gutters:nth-child(6) .oxd-select-text</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>80c08d52-7edb-4736-8ee3-6a14e809129a</webElementGuid>
+      <webElementGuid>561e5152-d5f6-46e1-8220-184ee9a068eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>oxd-select-text oxd-select-text--active</value>
-      <webElementGuid>7a86c4e2-d04f-41ae-a8e9-dac6863e454d</webElementGuid>
+      <webElementGuid>c902d81a-806f-4029-bbd3-17c2bc69bd11</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,31 +39,31 @@
       <name>text</name>
       <type>Main</type>
       <value>-- Select --</value>
-      <webElementGuid>4b4ced65-9674-454a-a1db-5a8f942f1f6f</webElementGuid>
+      <webElementGuid>94696cb4-9327-4913-b2ec-abdeaec1c45a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-799e96da7edbc69c0efca2907fdb8e87</value>
-      <webElementGuid>b6e1d53b-e86b-4377-a40c-982c5cbd4e1f</webElementGuid>
+      <value>md5.v1-ff08857c353367b098ef68f292abd29a</value>
+      <webElementGuid>4c31cb7d-7895-4b93-bea8-f6b4ca8569eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-card-container ')]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-form ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-select-text ')]</value>
-      <webElementGuid>c0984669-4e4d-427d-9034-ce60d1c473e2</webElementGuid>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item--gutters ') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-select-text ')]</value>
+      <webElementGuid>953f75e0-2fac-414e-8eb9-284640185e11</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-card-container ')]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-form ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-select-text ')]</value>
-      <webElementGuid>6f20879d-fc0c-4ef4-bedd-4084019f83c2</webElementGuid>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-grid-item--gutters ') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-select-text ')]</value>
+      <webElementGuid>d4afe999-7638-40c2-9463-8b9293a1fa27</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,6 +71,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = '-- Select --' or . = '-- Select --')]</value>
-      <webElementGuid>7f8dde55-7913-4f63-a030-8b1cd4dac906</webElementGuid>
+      <webElementGuid>e8ed4e1b-fc54-4153-9627-3499c5f90ebe</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

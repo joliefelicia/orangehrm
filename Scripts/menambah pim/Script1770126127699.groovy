@@ -27,48 +27,51 @@ WebUI.setText(findTestObject('Object Repository/admin/input_Password'), 'admin12
 
 WebUI.click(findTestObject('Object Repository/admin/button_Login'))
 
-WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/a_PIM'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/a_PIM'))
 
-WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Add'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/button_Add'))
 
-WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_First Name'), 'Jolie')
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_First Name'), 'Jolie')
 
-WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_Middle Name'), 'Felicia')
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_Middle Name'), 'Felicia')
 
-WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_Last Name'), 'Angel')
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_Last Name'), 'Angel')
 
-WebUI.uploadFile(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-file-input'), 'C:\\Users\\asus2\\Katalon Studio\\Orangehrm\\photo\\1742178398190.jpeg')
+WebUI.uploadFile(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-file-input'), 
+    'C:\\Users\\asus2\\Katalon Studio\\Orangehrm\\photo\\1742178398190.jpeg')
 
-WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/span_oxd-switch-input oxd-switch-input-active -l'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/span_oxd-switch-input oxd-switch-input-active -l'))
 
-WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active'), 'Joliefeliciaa')
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-input oxd-input-active'), 
+    'Joliefeliciaa')
 
-WebUI.setEncryptedText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_1'), 
+WebUI.setEncryptedText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-input oxd-input-active_1'), 
     '/5S6MFFLcE4mlsixtc6/Tg==')
 
-WebUI.setEncryptedText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_2'), 
+WebUI.setEncryptedText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-input oxd-input-active_2'), 
     '/5S6MFFLcE4mlsixtc6/Tg==')
 
 // 1. Menghasilkan angka acak (misal antara 0 sampai 9999)
 int randomNumber = Math.abs(new Random().nextInt(10000))
 
 //set kosong form employee id
-WebUI.sendKeys(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'), Keys.chord(
-        Keys.CONTROL, 'a'))
+WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-input oxd-input-focus employee id'), 
+    Keys.chord(Keys.CONTROL, 'a'))
 
-WebUI.sendKeys(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'), Keys.chord(
-        Keys.BACK_SPACE))
+WebUI.sendKeys(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-input oxd-input-focus employee id'), 
+    Keys.chord(Keys.BACK_SPACE))
 
 // 2. Masukkan ke dalam kolom input (Gunakan .toString() karena setText butuh Teks)
-WebUI.setText(findTestObject('admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-focus employee id'), randomNumber.toString())
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-input oxd-input-focus employee id'), 
+    randomNumber.toString())
 
-boolean result = WebUI.waitForElementPresent(findTestObject('admin/nambah pim/Page_OrangeHRM/span_Username already exists'), 
+boolean result = WebUI.waitForElementPresent(findTestObject('Object Repository/admin/nambah pim/nambah data job information/span_Username already exists'), 
     10)
 
 println(result)
 
 if (result == false) {
-    WebUI.click(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/button_Save'))
+    WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/button_Save'))
 } else {
     int randomNum12 = Math.abs(new Random().nextInt(1000))
 
@@ -88,9 +91,10 @@ if (result == false) {
 
 WebUI.delay(30)
 
-WebUI.setText(findTestObject('Object Repository/admin/nambah pim/Page_OrangeHRM/input_oxd-input oxd-input-active_3'), '787876756756')
+WebUI.setText(findTestObject('Object Repository/admin/nambah pim/nambah data job information/input_oxd-input oxd-input-active_3'), 
+    '787876756756')
 
-WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select_nationality'))
 
 WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Indonesian'))
 
@@ -98,7 +102,7 @@ WebUI.click(findTestObject('Object Repository/admin/nambah pim/span_Female'))
 
 WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save_1'))
 
-WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select_1'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select_blood_type'))
 
 WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_A'))
 
@@ -114,6 +118,8 @@ WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save_3'))
 
 WebUI.delay(15)
 
+WebUI.scrollToElement(findTestObject('admin/nambah pim/a_Contact Details'), 0)
+
 WebUI.click(findTestObject('Object Repository/admin/nambah pim/a_Contact Details'))
 
 WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active'), 'pramuka')
@@ -124,7 +130,7 @@ WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input
 
 WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_3'), '13145')
 
-WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select_nationality'))
 
 WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Indonesia'))
 
@@ -141,6 +147,8 @@ println(result1)
 
 if (result1 == false) {
     WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save'))
+
+    WebUI.acceptAlert()
 } else {
     int randomNum123 = Math.abs(new Random().nextInt(1000))
 
@@ -156,5 +164,33 @@ if (result1 == false) {
     WebUI.click(findTestObject('Object Repository/admin/nambah pim/button_Save'))
 }
 
-WebUI.click(findTestObject('admin/nambah pim/Page_OrangeHRM/a_Job'))
+WebUI.scrollToElement(findTestObject('admin/nambah pim/nambah data job information/a_Job'), 0)
+
+WebUI.click(findTestObject('admin/nambah pim/nambah data job information/a_Job'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Select_job position'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Account Assistant'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Select_job position'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_QA Engineer'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Select_job category'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Office and Clerical Workers'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Select_sub unit'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Engineering'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Select_location'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Account Assistant'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Select_employment status'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/div_Office and Clerical Workers'))
+
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/nambah data job information/button_Save'))
 

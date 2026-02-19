@@ -31,7 +31,7 @@ WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input
 
 WebUI.setText(findTestObject('Object Repository/admin/nambah pim/input_oxd-input oxd-input-active_3'), '13145')
 
-WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select'))
+WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Select_nationality'))
 
 WebUI.click(findTestObject('Object Repository/admin/nambah pim/div_Indonesia'))
 

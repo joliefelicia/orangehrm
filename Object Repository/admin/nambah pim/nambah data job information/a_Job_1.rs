@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Job_1</name>
+   <tag></tag>
+   <elementGuidId>0658b14b-37fb-4050-9c46-793cd153b206</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-wrapper ') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-item ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.orangehrm-tabs-wrapper:nth-child(6) .orangehrm-tabs-item</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>811083cd-c0fc-4479-9aa7-33ea1d29e1d6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>orangehrm-tabs-item</value>
+      <webElementGuid>854936cf-a7a7-4bbd-a921-1f7394d66f91</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/web/index.php/pim/viewJobDetails/empNumber/259</value>
+      <webElementGuid>92c7d04d-d842-457a-bc0a-14a0db82721c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Job</value>
+      <webElementGuid>d9edf10b-776c-4050-9b7f-6f5aff3986e3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e0b7edf1b7d6dca3a75012b4a4da7568</value>
+      <webElementGuid>8694e199-1755-48d0-9de3-2b2fe4f2588c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-wrapper ') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-item ')]</value>
+      <webElementGuid>75b649b9-446c-4f93-8cd7-4ca7f1027cb5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-wrapper ') and (position() = 6)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-tabs-item ')]</value>
+      <webElementGuid>c06be513-ce29-464e-9af5-38efab5b0356</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/web/index.php/pim/viewJobDetails/empNumber/259' and (text() = 'Job' or . = 'Job')]</value>
+      <webElementGuid>b0bf44b1-9456-4e5b-a5af-975d5864c264</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
