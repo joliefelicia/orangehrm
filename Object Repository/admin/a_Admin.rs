@@ -10,11 +10,15 @@
          <value>[href=&quot;\/web\/index\.php\/admin\/viewAdminModule&quot;]</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '/web/index.php/admin/viewAdminModule' and (text() = 'Admin' or . = 'Admin')]</value>
+      </entry>
+      <entry>
          <key>XPATH</key>
          <value>//*[@href = '/web/index.php/admin/viewAdminModule']</value>
       </entry>
    </selectorCollection>
-   <selectorMethod>XPATH</selectorMethod>
+   <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>bc8943fc-f094-4ff8-8c90-6bf97c47d794</webElementGuid>
+      <webElementGuid>cc5f6cdb-e600-4a17-a0c8-b5be4206629e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>class</name>
       <type>Main</type>
       <value>oxd-main-menu-item</value>
-      <webElementGuid>74abbf26-2b39-4835-a406-bf7aab1b35d3</webElementGuid>
+      <webElementGuid>5e1efeb6-7567-4fa8-8a18-ee6d95021020</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/web/index.php/admin/viewAdminModule</value>
-      <webElementGuid>e60fa240-08a1-4f08-881d-2e8d9da21306</webElementGuid>
+      <webElementGuid>ae7e50c0-9fa2-453f-b9c8-5dc58dd2411d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +51,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Admin</value>
-      <webElementGuid>b41e7937-4047-4f96-b963-4e1b4f71dbcc</webElementGuid>
+      <webElementGuid>e5de3515-80f8-4ec2-a084-3668268d741d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-605cde4963e37af8dc5645b668ea621a</value>
-      <webElementGuid>e057393b-f503-4907-8dac-f5499e7c2aaa</webElementGuid>
+      <webElementGuid>f2f37339-d199-4df7-bd0c-73743812e9f3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@href = '/web/index.php/admin/viewAdminModule']</value>
-      <webElementGuid>10a9230e-51c2-4ae9-a6d2-c78343e1d496</webElementGuid>
+      <webElementGuid>bae6998b-e687-4fde-a4d9-4d574081c949</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@href = '/web/index.php/admin/viewAdminModule']</value>
-      <webElementGuid>3efb76af-b24d-43ee-a79c-d5763d4454a5</webElementGuid>
+      <webElementGuid>d6b52783-adaa-4254-9aa8-81fbdec21599</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +83,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/web/index.php/admin/viewAdminModule' and (text() = 'Admin' or . = 'Admin')]</value>
-      <webElementGuid>4cbf5a0b-560f-4d0c-8857-03b690eb8834</webElementGuid>
+      <webElementGuid>01709034-0376-473e-99fb-ead49e8c95c6</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

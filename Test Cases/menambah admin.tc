@@ -6,18 +6,6 @@
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>f0551b8d-6d22-45ad-9c74-d5a1ea9a5126</testCaseGuid>
-   <variableLinks>
-      <testDataLinkId></testDataLinkId>
-      <type>DEFAULT</type>
-      <value></value>
-      <variableId>564ea6ee-2c75-4932-b488-853490ae4698</variableId>
-   </variableLinks>
-   <variableLinks>
-      <testDataLinkId></testDataLinkId>
-      <type>DEFAULT</type>
-      <value></value>
-      <variableId>30345d50-5b3d-499b-bb9f-089d2f9b16cd</variableId>
-   </variableLinks>
    <variable>
       <defaultValue>'Admin'</defaultValue>
       <description></description>
